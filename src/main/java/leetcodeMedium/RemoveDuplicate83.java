@@ -33,7 +33,7 @@ public class RemoveDuplicate83 {
                 head.next = deleteDuplicates(head.next.next);
             } else
                 head.next = deleteDuplicates(head.next);
-            return null;
+            return head;
         }
     }
 }
